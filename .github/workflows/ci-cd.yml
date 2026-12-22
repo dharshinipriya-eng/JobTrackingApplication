@@ -1,4 +1,3 @@
-
 name: Job Tracking Application CI/CD
 
 on:
@@ -15,13 +14,14 @@ jobs:
 
     steps:
       - name: Checkout source code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Set up Java
         uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: '23'
+          cache: maven
 
       - name: Build and run tests
         run: mvn -B clean verify
