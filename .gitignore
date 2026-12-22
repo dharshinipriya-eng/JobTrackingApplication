@@ -1,0 +1,38 @@
+
+# Maven build files
+target/
+BOOT-INF/
+
+# Java compiled files
+*.class
+*.jar
+*.war
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Application logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local database and user data
+users.json
+
+# Temporary files
+*.tmp
+*.bak
+
+# Test reports
+surefire-reports/
+users.json

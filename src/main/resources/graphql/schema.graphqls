@@ -1,0 +1,30 @@
+type Job {
+    id: ID
+    cmpName: String
+    jobTitle: String
+    location: String
+    status: String
+    salary: Float
+}
+input JobInput{
+      cmpName: String!
+      jobTitle: String!
+      location: String!
+      status: String!
+      salary: Float!
+      }
+
+type Query {
+    getAllJobs: [Job]
+    getJobsById(id: ID!): Job
+}
+
+type Mutation {
+    addUser(
+        cmpName: String!
+        jobTitle: String!
+        location: String!
+    ): Job
+    updateUser(id:ID!,input:JobInput!):Job
+    deleteUser(id:ID!):Boolean!
+}
