@@ -468,21 +468,4 @@ public class JobControllerTest {
 
 verify(jobService,times(1)).getAllUsers();
     }
-//    @Test
-//    void getAllUsersWithoutToken() throws Exception{
-//       mockMvc.perform(get("/jobDetail/getUser"))
-//               .andDo(print())
-//               .andExpect(status().isUnauthorized());
-//        verify(jobService,never()).getAllUsers();
-//
-//    }
-//    @Test
-//    void getAllUsersWithInvalidTokenTest() throws Exception {
-//
-//        mockMvc.perform(get("/jobDetail/getUser")
-//                        .header("Authorization", "Bearer invalidToken123"))
-//                .andDo(print())
-//                .andExpect(status().isUnauthorized());
-//        verify(jobService, never()).getAllUsers();
-//    }
 }
